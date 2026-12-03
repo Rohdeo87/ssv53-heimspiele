@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:13:29+00:00",
+  "generated_at": "2026-12-03T19:48:04+00:00",
   "selection_mode": "club-wide venue",
   "event_timing": {
     "before_minutes": 60,
@@ -21,10 +21,10 @@
       "ssv53-festival-unclear-duration-90-20260831"
     ]
   },
-  "total": 118,
+  "total": 119,
   "included": 42,
   "review": 0,
-  "excluded": 76,
+  "excluded": 77,
   "by_calendar": {
     "Rasen": 37,
     "Kunstrasen": 5
@@ -49,9 +49,9 @@
       "review": 0
     },
     "Schönwalder SV 53": {
-      "total": 2,
+      "total": 3,
       "included": 2,
-      "excluded": 0,
+      "excluded": 1,
       "review": 0
     },
     "Schönwalder SV 53 I (Fussball-3, 2019)": {
@@ -133,14 +133,14 @@
     {
       "date_from": "2027-04-01",
       "date_to": "2027-06-30",
-      "competition_rows": 28
+      "competition_rows": 29
     }
   ],
   "publication": {
     "schemaVersion": 1,
     "status": "ok",
-    "sourceGeneratedAt": "2026-12-03T05:13:29+00:00",
-    "sourceDigest": "a9be2aa792de4fc1a94017eafb6c84699cae17e1538c1d21ae14a19437415571",
+    "sourceGeneratedAt": "2026-12-03T19:48:04+00:00",
+    "sourceDigest": "e3a8a22aae4cdb07f0e0bae2dcd39c8020ab05112d808756c198da8ca6fa903c",
     "sourceCount": 42,
     "retainedCount": 0,
     "effectiveCount": 42,
