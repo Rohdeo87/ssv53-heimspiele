@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-08T02:21:00.100254+00:00",
+  "generatedAt": "2026-12-08T13:28:45.987684+00:00",
   "status": "ok",
   "counts": {
     "before": 42,
@@ -29,8 +29,8 @@
   "publication": {
     "schemaVersion": 1,
     "status": "ok",
-    "sourceGeneratedAt": "2026-12-08T02:20:59+00:00",
-    "sourceDigest": "238ad1e352fd8120b102beebf76a6cba8754fd441a46be5f5458a45a94ea8633",
+    "sourceGeneratedAt": "2026-12-08T13:28:45+00:00",
+    "sourceDigest": "98752de32380c5749181d14e05581bdb8faa7d95023a3183b32aa01eaa31cb01",
     "sourceCount": 42,
     "retainedCount": 0,
     "effectiveCount": 42,
