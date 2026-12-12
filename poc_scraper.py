@@ -1482,7 +1482,10 @@ def resolve_postponement_chain(
         item.team_role == "away" and item.team_id == item.away_team_id
         for item in final_rows
     )
-    if not any(item.venue_raw for item in final_rows) and not verified_away_target:
+    # FUSSBALL.DE omits the venue after a cancellation. Only the final
+    # kickoff counts, and every copy must explicitly rule out occupancy.
+    cancelled_target = all(is_non_occupancy_status(item.status) for item in final_rows)
+    if not any(item.venue_raw for item in final_rows) and not (verified_away_target or cancelled_target):
         raise ScrapeError(f"Verlegung {detail_id}: Spielstätte am Zieltermin fehlt")
     provenance = [
         {"from": item.kickoff, "to": item.postponed_to}
