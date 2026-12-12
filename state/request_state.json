@@ -1,7 +1,7 @@
 {
   "blocked_until": "",
-  "last_run_at": "2026-12-12T04:27:09.957270+00:00",
-  "last_status": "success",
+  "last_run_at": "2026-12-12T19:53:11.230214+00:00",
+  "last_status": "failed",
   "last_request_count": 4,
   "last_http_status": 200,
   "last_retry_after_seconds": null,
