@@ -1,5 +1,6 @@
 """Offline regressions for the 09.09.2026 cross-quarter relocation failure."""
 import json
+from dataclasses import replace
 from pathlib import Path
 
 from bs4 import BeautifulSoup
@@ -62,6 +63,47 @@ def test_explicit_cross_quarter_relocation_is_resolved_after_all_windows(tmp_pat
     assert quality["publishable"] is True
     resolution = quality["cross_window_resolution"]["duplicate_resolutions"][0]
     assert resolution["resolution_attempt"]["method"] == "explicit_postponement_chain"
+
+
+def test_cancelled_home_target_without_venue_is_excluded(tmp_path, monkeypatch):
+    first, second = relocation_windows()
+    target = BeautifulSoup(second, "lxml")
+    target.select_one(".row-venue").decompose()
+    score = target.select_one(".column-score a")
+    score.clear()
+    status_text = target.new_tag("span", attrs={"class": "info-text"})
+    status_text.string = "Absetzung"
+    score.append(status_text)
+
+    status, calls, quality = run_windows(tmp_path, monkeypatch, first, str(target))
+    assert status == 0
+    assert len(calls) == 4
+    assert quality["publishable"] is True
+    matches = json.loads((tmp_path / "output/all_matches.json").read_text(encoding="utf-8"))
+    assert len(matches) == 1
+    match = matches[0]
+    assert match["external_id"] == MATCH_ID
+    assert match["kickoff"] == "2026-10-08T19:30+02:00"
+    assert match["team_role"] == "home"
+    assert match["venue_rule"] == "Nicht stattfindend: Absetzung"
+    assert match["decision"] == "exclude"
+    assert match["calendar"] == match["venue_raw"] == ""
+
+
+@pytest.mark.parametrize("other_status", ["", "vorläufiges Spiel", "Abbruch"])
+def test_missing_home_venue_requires_consistent_cancellation(other_status):
+    first, second = relocation_windows()
+    config = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
+    old, target = [
+        poc_scraper.parse_club_matchplan(
+            body, "fixture://window", config, defer_duplicate_resolution=True
+        )[0] for body in (first, second)
+    ]
+    target.venue_raw = ""
+    target.status = "Absetzung"
+    other = replace(target, status=other_status)
+    with pytest.raises(poc_scraper.ScrapeError, match="Spielstätte am Zieltermin fehlt"):
+        poc_scraper.resolve_postponement_chain(MATCH_ID, [old, target, other])
 
 
 @pytest.mark.parametrize("mutation", ["target_missing", "team_changed", "number_changed", "venue_missing"])
