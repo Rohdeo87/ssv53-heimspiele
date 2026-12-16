@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T06:47:34+00:00",
+  "generated_at": "2026-12-16T18:14:20+00:00",
   "selection_mode": "club-wide venue",
   "event_timing": {
     "before_minutes": 60,
@@ -139,8 +139,8 @@
   "publication": {
     "schemaVersion": 1,
     "status": "ok",
-    "sourceGeneratedAt": "2026-12-16T06:47:34+00:00",
-    "sourceDigest": "216f7ddaf85b8d8a78268c6f51c10c4fb5e628fdc8c8cb46e6de0f338fad4910",
+    "sourceGeneratedAt": "2026-12-16T18:14:20+00:00",
+    "sourceDigest": "8e77cf18f41cb36c7a171da25d08c935b521a0707b6fe0b0a5e306fe4b328b04",
     "sourceCount": 42,
     "retainedCount": 0,
     "effectiveCount": 42,
