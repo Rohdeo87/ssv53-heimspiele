@@ -7,6 +7,8 @@ Der Workflow [club-results.yml](../.github/workflows/club-results.yml) läuft st
 - Der Abruf beachtet robots.txt, Wartezeiten, Antwortgrößen und Sperren. Pro Sport und Team bleibt die letzte erfolgreiche Abrufzeit erhalten, wenn eine Quelle nicht aktualisiert werden kann. `lastAttemptAt` ist kein Nachweis aktueller Ergebnisse. Bei `stale` oder veralteten Zeitstempeln die beiden Feeds und den letzten Actions-Lauf prüfen. Erst nach Ablauf von `nextAttemptAt` erneut abrufen.
 - Der Workflow verwendet ausschließlich das temporäre GitHub-Token des Checkouts für den Datenbranch. Er veröffentlicht weder Quell-HTML noch persönliche Kontaktlisten. Der Fußball-Workflow und Azure bleiben unabhängig.
 
+Jeder Actions-Lauf prüft vor der Veröffentlichung, ob die erwarteten Wettbewerbe vorhanden sind und die Mini-Termine als Spieltage geführt werden. Seine Zusammenfassung nennt pro Sport den ältesten Teamstand, den letzten Versuch und eine eventuelle Abrufpause in Berliner Zeit. Eine Abrufpause einer Quelle verhindert die Aktualisierung der anderen Sportart nicht.
+
 ## Lokal prüfen
 
 Mit Python 3.12 im Repository-Stamm ausführen.

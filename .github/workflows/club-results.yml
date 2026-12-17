@@ -45,6 +45,8 @@ jobs:
           sparse-checkout: club-results
       - name: Ergebnisse abgleichen
         run: python -m club_results results-publish/club-results
+      - name: Teamliste, Spieltage und Zeitstempel prüfen
+        run: python -m club_results.verify results-publish/club-results
       - name: Nur die geprüften Spieldaten veröffentlichen
         working-directory: results-publish
         run: |

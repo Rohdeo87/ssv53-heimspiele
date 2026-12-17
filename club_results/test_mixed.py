@@ -68,3 +68,35 @@ def test_bad_result_or_season(old, new):
 def test_no_silent_result_loss():
     with pytest.raises(ParseError):
         check_loss({"matches": [{"state": "result"}]}, {"matches": [{"state": "scheduled"}]})
+
+
+def test_age_and_retry_do_not_claim_success():
+    from .verify import inspect
+    now = datetime(2026, 12, 17, 10, 0, tzinfo=timezone.utc)
+    team = dict(id="vb-mixed-2", matches=[{}], fetchedAt=now.isoformat())
+    feed = dict(schemaVersion=1, sport="volleyball", teams=[team], stale=False,
+                lastAttemptAt=now.isoformat())
+    assert inspect(feed, "volleyball", now)[0] == "Aktuell"
+    team["fetchedAt"] = "2026-12-16T05:15:00+00:00"
+    assert inspect(feed, "volleyball", now)[0] == "Verzögert"
+    feed["nextAttemptAt"] = "2026-12-18T10:00:00+00:00"
+    feed["stale"] = True
+    assert inspect(feed, "volleyball", now)[0] == "Abrufpause"
+
+
+def test_release_guard():
+    from .verify import inspect
+    feed = dict(schemaVersion=1, sport="handball", teams=[dict(id="hb-507794")])
+    with pytest.raises(ValueError, match="Withdrawn"):
+        inspect(feed, "handball", datetime.now(timezone.utc))
+
+
+def test_no_source_requests_while_paused(tmp_path, monkeypatch):
+    import json
+    from . import __main__ as cli
+    path = tmp_path / "handball.json"
+    previous = json.dumps(dict(schemaVersion=1, sport="handball", nextAttemptAt="2099-12-18T10:00:00+00:00"))
+    path.write_text(previous)
+    monkeypatch.setattr(cli, "Fetcher", lambda: pytest.fail("No source traffic while paused"))
+    assert not cli.refresh(tmp_path, "handball")
+    assert path.read_text() == previous

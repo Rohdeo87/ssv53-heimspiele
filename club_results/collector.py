@@ -82,6 +82,7 @@ class Fetcher:
                 with self.session.get(url, timeout=(5, 12), allow_redirects=False, stream=True) as response:
                     status = response.status_code
                     if status in {403, 406, 429}:
+                        print("HTTP", status, host, "robots" if urlsplit(url).path == "/robots.txt" else "data")
                         self.blocked.add(host)
                         pause = 86400 if status != 429 else 3600
                         retry = response.headers.get("Retry-After", "")
