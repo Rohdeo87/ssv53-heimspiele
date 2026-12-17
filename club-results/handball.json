@@ -1,9 +1,9 @@
 {
  "schemaVersion": 1,
  "sport": "handball",
- "lastAttemptAt": "2026-12-17T08:23:47+00:00",
+ "lastAttemptAt": "2026-12-17T08:26:48+00:00",
  "lastSuccessAt": "2026-12-17T08:23:47+00:00",
- "stale": false,
+ "stale": true,
  "source": {
   "label": "nuLiga · HV Brandenburg",
   "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/clubTeams?club=33547"
@@ -385,7 +385,7 @@
     }
    ],
    "fetchedAt": "2026-12-17T08:23:47+00:00",
-   "stale": false,
+   "stale": true,
    "teamStatus": "active",
    "teamNote": ""
   },
@@ -768,7 +768,7 @@
     }
    ],
    "fetchedAt": "2026-12-17T08:23:47+00:00",
-   "stale": false,
+   "stale": true,
    "teamStatus": "active",
    "teamNote": ""
   },
@@ -1305,7 +1305,7 @@
     }
    ],
    "fetchedAt": "2026-12-17T08:23:47+00:00",
-   "stale": false,
+   "stale": true,
    "teamStatus": "active",
    "teamNote": ""
   },
@@ -1445,7 +1445,7 @@
     }
    ],
    "fetchedAt": "2026-12-17T08:23:47+00:00",
-   "stale": false,
+   "stale": true,
    "teamStatus": "active",
    "teamNote": ""
   },
@@ -1556,7 +1556,7 @@
     }
    ],
    "fetchedAt": "2026-12-17T08:23:47+00:00",
-   "stale": false,
+   "stale": true,
    "teamStatus": "active",
    "teamNote": ""
   },
@@ -2090,9 +2090,11 @@
     }
    ],
    "fetchedAt": "2026-12-17T08:23:47+00:00",
-   "stale": false,
+   "stale": true,
    "teamStatus": "active",
    "teamNote": ""
   }
- ]
+ ],
+ "warning": "Quelle konnte nicht aktualisiert werden. Angezeigt wird gegebenenfalls der letzte erfolgreiche Stand.",
+ "nextAttemptAt": "2026-12-18T08:26:48+00:00"
 }
