@@ -1,0 +1,2098 @@
+{
+ "schemaVersion": 1,
+ "sport": "handball",
+ "lastAttemptAt": "2026-12-17T08:23:47+00:00",
+ "lastSuccessAt": "2026-12-17T08:23:47+00:00",
+ "stale": false,
+ "source": {
+  "label": "nuLiga · HV Brandenburg",
+  "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/clubTeams?club=33547"
+ },
+ "teams": [
+  {
+   "id": "hb-506934",
+   "groupId": "506934",
+   "label": "Männer",
+   "league": "Kreisoberliga Staffel 1",
+   "season": "2026/27",
+   "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?championship=HVBrandenburg+2026+%2F+2027&group=506934",
+   "standings": {
+    "kind": "table",
+    "rows": [
+     {
+      "rank": 1,
+      "name": "SSV Falkensee II",
+      "isSSV": false,
+      "played": 6,
+      "goals": [
+       225,
+       151
+      ],
+      "points": "12:0",
+      "difference": 74,
+      "won": 6,
+      "drawn": 0,
+      "lost": 0
+     },
+     {
+      "rank": 2,
+      "name": "HC Neuruppin II",
+      "isSSV": false,
+      "played": 6,
+      "goals": [
+       182,
+       179
+      ],
+      "points": "9:3",
+      "difference": 3,
+      "won": 4,
+      "drawn": 1,
+      "lost": 1
+     },
+     {
+      "rank": 3,
+      "name": "Handball Club Pritzwalk",
+      "isSSV": false,
+      "played": 6,
+      "goals": [
+       147,
+       140
+      ],
+      "points": "7:5",
+      "difference": 7,
+      "won": 3,
+      "drawn": 1,
+      "lost": 2
+     },
+     {
+      "rank": 4,
+      "name": "FK Hansa Wittstock 1919 II",
+      "isSSV": false,
+      "played": 7,
+      "goals": [
+       166,
+       160
+      ],
+      "points": "6:8",
+      "difference": 6,
+      "won": 3,
+      "drawn": 0,
+      "lost": 4
+     },
+     {
+      "rank": 5,
+      "name": "SGH Elektronik Kyritz e.V.",
+      "isSSV": false,
+      "played": 5,
+      "goals": [
+       142,
+       144
+      ],
+      "points": "4:6",
+      "difference": -2,
+      "won": 2,
+      "drawn": 0,
+      "lost": 3
+     },
+     {
+      "rank": 6,
+      "name": "SV Blau-Weiß Perleberg II",
+      "isSSV": false,
+      "played": 5,
+      "goals": [
+       162,
+       174
+      ],
+      "points": "2:8",
+      "difference": -12,
+      "won": 1,
+      "drawn": 0,
+      "lost": 4
+     },
+     {
+      "rank": 7,
+      "name": "Schönwalder SV 53",
+      "isSSV": true,
+      "played": 5,
+      "goals": [
+       103,
+       179
+      ],
+      "points": "0:10",
+      "difference": -76,
+      "won": 0,
+      "drawn": 0,
+      "lost": 5
+     }
+    ],
+    "message": "Offizielle Tabellenreihenfolge."
+   },
+   "matches": [
+    {
+     "id": "hb-506934-106002",
+     "number": "106002",
+     "home": "Schönwalder SV 53",
+     "away": "SSV Falkensee II",
+     "kind": "match",
+     "isHome": true,
+     "score": [
+      27,
+      39
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2026-09-12",
+     "time": "15:00",
+     "startsAt": "2026-09-12T15:00:00+02:00"
+    },
+    {
+     "id": "hb-506934-106007",
+     "number": "106007",
+     "home": "FK Hansa Wittstock 1919 II",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      35,
+      14
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Stadthalle Wittstock",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7798"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2026-09-19",
+     "time": "13:00",
+     "startsAt": "2026-09-19T13:00:00+02:00"
+    },
+    {
+     "id": "hb-506934-106017",
+     "number": "106017",
+     "home": "HC Neuruppin II",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      26,
+      24
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle am Oberstufenzentrum",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7652"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2026-11-07",
+     "time": "17:00",
+     "startsAt": "2026-11-07T17:00:00+01:00"
+    },
+    {
+     "id": "hb-506934-106026",
+     "number": "106026",
+     "home": "SGH Elektronik Kyritz e.V.",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      33,
+      22
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle am Gymnasium",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7940"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2026-12-05",
+     "time": "15:00",
+     "startsAt": "2026-12-05T15:00:00+01:00"
+    },
+    {
+     "id": "hb-506934-106030",
+     "number": "106030",
+     "home": "SSV Falkensee II",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      46,
+      16
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Stadthalle Falkensee (neu)",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=19088"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2026-12-13",
+     "time": "14:00",
+     "startsAt": "2026-12-13T14:00:00+01:00"
+    },
+    {
+     "id": "hb-506934-106009",
+     "number": "106009",
+     "home": "Schönwalder SV 53",
+     "away": "Handball Club Pritzwalk",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2027-01-09",
+     "time": "14:00",
+     "startsAt": "2027-01-09T14:00:00+01:00"
+    },
+    {
+     "id": "hb-506934-106016",
+     "number": "106016",
+     "home": "Schönwalder SV 53",
+     "away": "SV Blau-Weiß Perleberg II",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "postponed",
+     "note": "Verlegt",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2027-01-30",
+     "time": "15:00",
+     "startsAt": "2027-01-30T15:00:00+01:00"
+    },
+    {
+     "id": "hb-506934-106035",
+     "number": "106035",
+     "home": "Schönwalder SV 53",
+     "away": "FK Hansa Wittstock 1919 II",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2027-02-13",
+     "time": "18:15",
+     "startsAt": "2027-02-13T18:15:00+01:00"
+    },
+    {
+     "id": "hb-506934-106044",
+     "number": "106044",
+     "home": "SV Blau-Weiß Perleberg II",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Rolandhalle Perleberg",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7935"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2027-03-06",
+     "time": "16:30",
+     "startsAt": "2027-03-06T16:30:00+01:00"
+    },
+    {
+     "id": "hb-506934-106037",
+     "number": "106037",
+     "home": "Handball Club Pritzwalk",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Herbert-Quandt-Sporthalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7936"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2027-03-20",
+     "time": "18:30",
+     "startsAt": "2027-03-20T18:30:00+01:00"
+    },
+    {
+     "id": "hb-506934-106045",
+     "number": "106045",
+     "home": "Schönwalder SV 53",
+     "away": "HC Neuruppin II",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2027-04-10",
+     "time": "18:00",
+     "startsAt": "2027-04-10T18:00:00+02:00"
+    },
+    {
+     "id": "hb-506934-106054",
+     "number": "106054",
+     "home": "Schönwalder SV 53",
+     "away": "SGH Elektronik Kyritz e.V.",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=506934",
+     "date": "2027-04-24",
+     "time": "17:15",
+     "startsAt": "2027-04-24T17:15:00+02:00"
+    }
+   ],
+   "fetchedAt": "2026-12-17T08:23:47+00:00",
+   "stale": false,
+   "teamStatus": "active",
+   "teamNote": ""
+  },
+  {
+   "id": "hb-507758",
+   "groupId": "507758",
+   "label": "Frauen",
+   "league": "Kreisoberliga Frauen I",
+   "season": "2026/27",
+   "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?championship=HVBrandenburg+2026+%2F+2027&group=507758",
+   "standings": {
+    "kind": "table",
+    "rows": [
+     {
+      "rank": 1,
+      "name": "SV Eichstädt 1949",
+      "isSSV": false,
+      "played": 7,
+      "goals": [
+       187,
+       151
+      ],
+      "points": "12:2",
+      "difference": 36,
+      "won": 6,
+      "drawn": 0,
+      "lost": 1
+     },
+     {
+      "rank": 2,
+      "name": "Oranienburger HC II",
+      "isSSV": false,
+      "played": 6,
+      "goals": [
+       175,
+       123
+      ],
+      "points": "10:2",
+      "difference": 52,
+      "won": 5,
+      "drawn": 0,
+      "lost": 1
+     },
+     {
+      "rank": 3,
+      "name": "FK Hansa Wittstock 1919",
+      "isSSV": false,
+      "played": 7,
+      "goals": [
+       163,
+       106
+      ],
+      "points": "10:4",
+      "difference": 57,
+      "won": 5,
+      "drawn": 0,
+      "lost": 2
+     },
+     {
+      "rank": 4,
+      "name": "SV Blau-Weiß Perleberg",
+      "isSSV": false,
+      "played": 6,
+      "goals": [
+       120,
+       134
+      ],
+      "points": "6:6",
+      "difference": -14,
+      "won": 3,
+      "drawn": 0,
+      "lost": 3
+     },
+     {
+      "rank": 5,
+      "name": "SV Motor Hennigsdorf",
+      "isSSV": false,
+      "played": 6,
+      "goals": [
+       135,
+       162
+      ],
+      "points": "4:8",
+      "difference": -27,
+      "won": 2,
+      "drawn": 0,
+      "lost": 4
+     },
+     {
+      "rank": 6,
+      "name": "Schönwalder SV 53",
+      "isSSV": true,
+      "played": 6,
+      "goals": [
+       94,
+       158
+      ],
+      "points": "2:10",
+      "difference": -64,
+      "won": 1,
+      "drawn": 0,
+      "lost": 5
+     },
+     {
+      "rank": 7,
+      "name": "HSV Oberhavel",
+      "isSSV": false,
+      "played": 6,
+      "goals": [
+       135,
+       175
+      ],
+      "points": "0:12",
+      "difference": -40,
+      "won": 0,
+      "drawn": 0,
+      "lost": 6
+     }
+    ],
+    "message": "Offizielle Tabellenreihenfolge."
+   },
+   "matches": [
+    {
+     "id": "hb-507758-113002",
+     "number": "113002",
+     "home": "Schönwalder SV 53",
+     "away": "Oranienburger HC II",
+     "kind": "match",
+     "isHome": true,
+     "score": [
+      13,
+      33
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2026-09-12",
+     "time": "17:30",
+     "startsAt": "2026-09-12T17:30:00+02:00"
+    },
+    {
+     "id": "hb-507758-113007",
+     "number": "113007",
+     "home": "FK Hansa Wittstock 1919",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      21,
+      6
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Stadthalle Wittstock",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7798"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2026-09-19",
+     "time": "15:15",
+     "startsAt": "2026-09-19T15:15:00+02:00"
+    },
+    {
+     "id": "hb-507758-113016",
+     "number": "113016",
+     "home": "Schönwalder SV 53",
+     "away": "SV Blau-Weiß Perleberg",
+     "kind": "match",
+     "isHome": true,
+     "score": [
+      18,
+      23
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2026-10-10",
+     "time": "16:00",
+     "startsAt": "2026-10-10T16:00:00+02:00"
+    },
+    {
+     "id": "hb-507758-113017",
+     "number": "113017",
+     "home": "SV Eichstädt 1949",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      32,
+      15
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Oberkrämerhalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=13546"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2026-11-07",
+     "time": "15:30",
+     "startsAt": "2026-11-07T15:30:00+01:00"
+    },
+    {
+     "id": "hb-507758-113026",
+     "number": "113026",
+     "home": "HSV Oberhavel",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      19,
+      24
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle Borgsdorf",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=16106"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2026-11-28",
+     "time": "16:00",
+     "startsAt": "2026-11-28T16:00:00+01:00"
+    },
+    {
+     "id": "hb-507758-113030",
+     "number": "113030",
+     "home": "Oranienburger HC II",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      30,
+      18
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle am L.-Henriette Gymnasium",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7651"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2026-12-13",
+     "time": "14:30",
+     "startsAt": "2026-12-13T14:30:00+01:00"
+    },
+    {
+     "id": "hb-507758-113009",
+     "number": "113009",
+     "home": "Schönwalder SV 53",
+     "away": "SV Motor Hennigsdorf",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2027-01-09",
+     "time": "16:15",
+     "startsAt": "2027-01-09T16:15:00+01:00"
+    },
+    {
+     "id": "hb-507758-113035",
+     "number": "113035",
+     "home": "Schönwalder SV 53",
+     "away": "FK Hansa Wittstock 1919",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2027-02-13",
+     "time": "16:00",
+     "startsAt": "2027-02-13T16:00:00+01:00"
+    },
+    {
+     "id": "hb-507758-113037",
+     "number": "113037",
+     "home": "SV Motor Hennigsdorf",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Stadtsporthalle Süd",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7866"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2027-02-28",
+     "time": "14:00",
+     "startsAt": "2027-02-28T14:00:00+01:00"
+    },
+    {
+     "id": "hb-507758-113044",
+     "number": "113044",
+     "home": "SV Blau-Weiß Perleberg",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Rolandhalle Perleberg",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7935"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2027-03-06",
+     "time": "14:00",
+     "startsAt": "2027-03-06T14:00:00+01:00"
+    },
+    {
+     "id": "hb-507758-113045",
+     "number": "113045",
+     "home": "Schönwalder SV 53",
+     "away": "SV Eichstädt 1949",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2027-04-10",
+     "time": "15:45",
+     "startsAt": "2027-04-10T15:45:00+02:00"
+    },
+    {
+     "id": "hb-507758-113054",
+     "number": "113054",
+     "home": "Schönwalder SV 53",
+     "away": "HSV Oberhavel",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507758",
+     "date": "2027-04-24",
+     "time": "15:00",
+     "startsAt": "2027-04-24T15:00:00+02:00"
+    }
+   ],
+   "fetchedAt": "2026-12-17T08:23:47+00:00",
+   "stale": false,
+   "teamStatus": "active",
+   "teamNote": ""
+  },
+  {
+   "id": "hb-507445",
+   "groupId": "507445",
+   "label": "männliche Jugend D",
+   "league": "Kreisoberliga männliche Jugend D II",
+   "season": "2026/27",
+   "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?championship=HVBrandenburg+2026+%2F+2027&group=507445",
+   "standings": {
+    "kind": "table",
+    "rows": [
+     {
+      "rank": 1,
+      "name": "SV Eichstädt 1949",
+      "isSSV": false,
+      "played": 10,
+      "goals": [
+       245,
+       126
+      ],
+      "points": "20:0",
+      "difference": 119,
+      "won": 10,
+      "drawn": 0,
+      "lost": 0
+     },
+     {
+      "rank": 2,
+      "name": "HSV Bernauer Bären II",
+      "isSSV": false,
+      "played": 10,
+      "goals": [
+       231,
+       172
+      ],
+      "points": "15:5",
+      "difference": 59,
+      "won": 7,
+      "drawn": 1,
+      "lost": 2
+     },
+     {
+      "rank": 3,
+      "name": "Oranienburger HC IV",
+      "isSSV": false,
+      "played": 10,
+      "goals": [
+       197,
+       171
+      ],
+      "points": "12:8",
+      "difference": 26,
+      "won": 5,
+      "drawn": 2,
+      "lost": 3
+     },
+     {
+      "rank": 4,
+      "name": "Schönwalder SV 53",
+      "isSSV": true,
+      "played": 10,
+      "goals": [
+       163,
+       207
+      ],
+      "points": "8:12",
+      "difference": -44,
+      "won": 3,
+      "drawn": 2,
+      "lost": 5
+     },
+     {
+      "rank": 5,
+      "name": "HSV Oberhavel",
+      "isSSV": false,
+      "played": 10,
+      "goals": [
+       127,
+       189
+      ],
+      "points": "4:16",
+      "difference": -62,
+      "won": 2,
+      "drawn": 0,
+      "lost": 8
+     },
+     {
+      "rank": 6,
+      "name": "1. SV Eberswalde II",
+      "isSSV": false,
+      "played": 10,
+      "goals": [
+       180,
+       278
+      ],
+      "points": "1:19",
+      "difference": -98,
+      "won": 0,
+      "drawn": 1,
+      "lost": 9
+     }
+    ],
+    "message": "Offizielle Tabellenreihenfolge."
+   },
+   "matches": [
+    {
+     "id": "hb-507445-1232003",
+     "number": "1232003",
+     "home": "HSV Bernauer Bären II",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      21,
+      21
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle der Oberschule Bernau",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7862"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2026-09-05",
+     "time": "10:00",
+     "startsAt": "2026-09-05T10:00:00+02:00"
+    },
+    {
+     "id": "hb-507445-1232002",
+     "number": "1232002",
+     "home": "1. SV Eberswalde II",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      20,
+      22
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle der Oberschule Bernau",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7862"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2026-09-05",
+     "time": "11:20",
+     "startsAt": "2026-09-05T11:20:00+02:00"
+    },
+    {
+     "id": "hb-507445-1232011",
+     "number": "1232011",
+     "home": "1. SV Eberswalde II",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      15,
+      22
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "MBS Arena / Turm-Erlebniscity",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7650"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2026-09-26",
+     "time": "14:15",
+     "startsAt": "2026-09-26T14:15:00+02:00"
+    },
+    {
+     "id": "hb-507445-1232012",
+     "number": "1232012",
+     "home": "Oranienburger HC IV",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      29,
+      15
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "MBS Arena / Turm-Erlebniscity",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7650"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2026-09-26",
+     "time": "15:30",
+     "startsAt": "2026-09-26T15:30:00+02:00"
+    },
+    {
+     "id": "hb-507445-1232013",
+     "number": "1232013",
+     "home": "Schönwalder SV 53",
+     "away": "HSV Oberhavel",
+     "kind": "match",
+     "isHome": true,
+     "score": [
+      18,
+      11
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2026-10-10",
+     "time": "10:00",
+     "startsAt": "2026-10-10T10:00:00+02:00"
+    },
+    {
+     "id": "hb-507445-1232015",
+     "number": "1232015",
+     "home": "Schönwalder SV 53",
+     "away": "HSV Bernauer Bären II",
+     "kind": "match",
+     "isHome": true,
+     "score": [
+      14,
+      15
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2026-10-10",
+     "time": "13:00",
+     "startsAt": "2026-10-10T13:00:00+02:00"
+    },
+    {
+     "id": "hb-507445-1232022",
+     "number": "1232022",
+     "home": "Oranienburger HC IV",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      24,
+      24
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle OSZ",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7788"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2026-11-15",
+     "time": "10:00",
+     "startsAt": "2026-11-15T10:00:00+01:00"
+    },
+    {
+     "id": "hb-507445-1232023",
+     "number": "1232023",
+     "home": "Schönwalder SV 53",
+     "away": "HSV Oberhavel",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "status",
+     "note": "WH · Wertung gegen Heimmannschaft",
+     "venue": {
+      "label": "Sporthalle OSZ",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7788"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2026-11-15",
+     "time": "11:15",
+     "startsAt": "2026-11-15T11:15:00+01:00"
+    },
+    {
+     "id": "hb-507445-1232029",
+     "number": "1232029",
+     "home": "Oranienburger HC IV",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      39,
+      12
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Oberkrämerhalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=13546"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2026-12-12",
+     "time": "12:15",
+     "startsAt": "2026-12-12T12:15:00+01:00"
+    },
+    {
+     "id": "hb-507445-1232030",
+     "number": "1232030",
+     "home": "SV Eichstädt 1949",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      33,
+      15
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Oberkrämerhalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=13546"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2026-12-12",
+     "time": "13:30",
+     "startsAt": "2026-12-12T13:30:00+01:00"
+    },
+    {
+     "id": "hb-507445-1232034",
+     "number": "1232034",
+     "home": "Schönwalder SV 53",
+     "away": "Oranienburger HC IV",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2027-02-13",
+     "time": "10:00",
+     "startsAt": "2027-02-13T10:00:00+01:00"
+    },
+    {
+     "id": "hb-507445-1232036",
+     "number": "1232036",
+     "home": "Schönwalder SV 53",
+     "away": "HSV Bernauer Bären II",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2027-02-13",
+     "time": "13:00",
+     "startsAt": "2027-02-13T13:00:00+01:00"
+    },
+    {
+     "id": "hb-507445-1232041",
+     "number": "1232041",
+     "home": "Schönwalder SV 53",
+     "away": "1. SV Eberswalde II",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle Borgsdorf",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=16106"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2027-02-28",
+     "time": "11:15",
+     "startsAt": "2027-02-28T11:15:00+01:00"
+    },
+    {
+     "id": "hb-507445-1232042",
+     "number": "1232042",
+     "home": "HSV Oberhavel",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle Borgsdorf",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=16106"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2027-02-28",
+     "time": "12:30",
+     "startsAt": "2027-02-28T12:30:00+01:00"
+    },
+    {
+     "id": "hb-507445-1232046",
+     "number": "1232046",
+     "home": "Schönwalder SV 53",
+     "away": "SV Eichstädt 1949",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2027-03-06",
+     "time": "10:00",
+     "startsAt": "2027-03-06T10:00:00+01:00"
+    },
+    {
+     "id": "hb-507445-1232048",
+     "number": "1232048",
+     "home": "Schönwalder SV 53",
+     "away": "HSV Oberhavel",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2027-03-06",
+     "time": "13:00",
+     "startsAt": "2027-03-06T13:00:00+01:00"
+    },
+    {
+     "id": "hb-507445-1232050",
+     "number": "1232050",
+     "home": "HSV Bernauer Bären II",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Oberkrämerhalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=13546"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2027-04-11",
+     "time": "11:15",
+     "startsAt": "2027-04-11T11:15:00+02:00"
+    },
+    {
+     "id": "hb-507445-1232051",
+     "number": "1232051",
+     "home": "SV Eichstädt 1949",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Oberkrämerhalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=13546"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2027-04-11",
+     "time": "12:30",
+     "startsAt": "2027-04-11T12:30:00+02:00"
+    },
+    {
+     "id": "hb-507445-1232058",
+     "number": "1232058",
+     "home": "Schönwalder SV 53",
+     "away": "1. SV Eberswalde II",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2027-04-25",
+     "time": "11:00",
+     "startsAt": "2027-04-25T11:00:00+02:00"
+    },
+    {
+     "id": "hb-507445-1232060",
+     "number": "1232060",
+     "home": "Schönwalder SV 53",
+     "away": "SV Eichstädt 1949",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507445",
+     "date": "2027-04-25",
+     "time": "13:30",
+     "startsAt": "2027-04-25T13:30:00+02:00"
+    }
+   ],
+   "fetchedAt": "2026-12-17T08:23:47+00:00",
+   "stale": false,
+   "teamStatus": "active",
+   "teamNote": ""
+  },
+  {
+   "id": "hb-507465",
+   "groupId": "507465",
+   "label": "gemischte Jugend F / Mini",
+   "league": "Kreisoberliga gemischte Jugend F II",
+   "season": "2026/27",
+   "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?championship=HVBrandenburg+2026+%2F+2027&group=507465",
+   "standings": {
+    "kind": "participants",
+    "rows": [
+     {
+      "name": "Oranienburger HC",
+      "isSSV": false
+     },
+     {
+      "name": "SV Eichstädt 1949",
+      "isSSV": false
+     },
+     {
+      "name": "Schönwalder SV 53",
+      "isSSV": true
+     },
+     {
+      "name": "TSG Liebenwalde II",
+      "isSSV": false
+     },
+     {
+      "name": "TSG Liebenwalde",
+      "isSSV": false
+     }
+    ],
+    "message": "Die Quelle veröffentlicht eine Teilnehmerliste, keine Rangliste."
+   },
+   "matches": [
+    {
+     "id": "hb-507465-0-7a15bd40aa52",
+     "number": "",
+     "home": "Oranienburger HC",
+     "away": "",
+     "kind": "festival",
+     "isHome": null,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle am L.-Henriette Gymnasium",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7651"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507465",
+     "date": "2026-10-10",
+     "time": "10:00",
+     "startsAt": "2026-10-10T10:00:00+02:00"
+    },
+    {
+     "id": "hb-507465-0-ffe900648bc5",
+     "number": "",
+     "home": "SV Eichstädt 1949",
+     "away": "",
+     "kind": "festival",
+     "isHome": null,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Oberkrämerhalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=13546"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507465",
+     "date": "2026-11-01",
+     "time": "10:00",
+     "startsAt": "2026-11-01T10:00:00+01:00"
+    },
+    {
+     "id": "hb-507465-0-1a87448ac16a",
+     "number": "",
+     "home": "TSG Liebenwalde II",
+     "away": "",
+     "kind": "festival",
+     "isHome": null,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Weinberghalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7864"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507465",
+     "date": "2026-12-05",
+     "time": "11:00",
+     "startsAt": "2026-12-05T11:00:00+01:00"
+    },
+    {
+     "id": "hb-507465-0-9bc8f910e282",
+     "number": "",
+     "home": "Schönwalder SV 53",
+     "away": "",
+     "kind": "festival",
+     "isHome": null,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507465",
+     "date": "2027-01-16",
+     "time": "10:00",
+     "startsAt": "2027-01-16T10:00:00+01:00"
+    },
+    {
+     "id": "hb-507465-0-2eeeb05c9d37",
+     "number": "",
+     "home": "TSG Liebenwalde",
+     "away": "",
+     "kind": "festival",
+     "isHome": null,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Weinberghalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7864"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507465",
+     "date": "2027-02-14",
+     "time": "14:00",
+     "startsAt": "2027-02-14T14:00:00+01:00"
+    }
+   ],
+   "fetchedAt": "2026-12-17T08:23:47+00:00",
+   "stale": false,
+   "teamStatus": "active",
+   "teamNote": ""
+  },
+  {
+   "id": "hb-517450",
+   "groupId": "517450",
+   "label": "Männer · Pokal",
+   "league": "Verbandspokal 1. Runde Männer Gruppe 13",
+   "season": "2026/27",
+   "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?championship=HVBr+Pokal+2026+%2F+2027&group=517450",
+   "standings": {
+    "kind": "table",
+    "rows": [
+     {
+      "rank": 1,
+      "name": "HC Neuruppin",
+      "isSSV": false,
+      "played": 2,
+      "goals": [
+       42,
+       25
+      ],
+      "points": "4:0",
+      "difference": 17,
+      "won": 2,
+      "drawn": 0,
+      "lost": 0
+     },
+     {
+      "rank": 2,
+      "name": "SV Motor Hennigsdorf",
+      "isSSV": false,
+      "played": 2,
+      "goals": [
+       48,
+       31
+      ],
+      "points": "2:2",
+      "difference": 17,
+      "won": 1,
+      "drawn": 0,
+      "lost": 1
+     },
+     {
+      "rank": 3,
+      "name": "Schönwalder SV 53",
+      "isSSV": true,
+      "played": 2,
+      "goals": [
+       20,
+       54
+      ],
+      "points": "0:4",
+      "difference": -34,
+      "won": 0,
+      "drawn": 0,
+      "lost": 2
+     }
+    ],
+    "message": "Offizielle Tabellenreihenfolge."
+   },
+   "matches": [
+    {
+     "id": "hb-517450-16137",
+     "number": "16137",
+     "home": "SV Motor Hennigsdorf",
+     "away": "Schönwalder SV 53",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      32,
+      11
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=4&championship=HVBr+Pokal+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?championship=HVBr+Pokal+2026+%2F+2027&group=517450",
+     "date": "2026-09-05",
+     "time": "15:00",
+     "startsAt": "2026-09-05T15:00:00+02:00"
+    },
+    {
+     "id": "hb-517450-16138",
+     "number": "16138",
+     "home": "Schönwalder SV 53",
+     "away": "HC Neuruppin",
+     "kind": "match",
+     "isHome": true,
+     "score": [
+      9,
+      22
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=4&championship=HVBr+Pokal+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?championship=HVBr+Pokal+2026+%2F+2027&group=517450",
+     "date": "2026-09-05",
+     "time": "16:30",
+     "startsAt": "2026-09-05T16:30:00+02:00"
+    }
+   ],
+   "fetchedAt": "2026-12-17T08:23:47+00:00",
+   "stale": false,
+   "teamStatus": "active",
+   "teamNote": ""
+  },
+  {
+   "id": "hb-507452",
+   "groupId": "507452",
+   "label": "gemischte Jugend E",
+   "league": "Kreisoberliga männliche Jugend E I",
+   "season": "2026/27",
+   "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?championship=HVBrandenburg+2026+%2F+2027&group=507452",
+   "standings": {
+    "kind": "table",
+    "rows": [
+     {
+      "rank": 1,
+      "name": "HC Neuruppin (G JE)",
+      "isSSV": false,
+      "played": 9,
+      "goals": [
+       139,
+       51
+      ],
+      "points": "18:0",
+      "difference": 88,
+      "won": 9,
+      "drawn": 0,
+      "lost": 0
+     },
+     {
+      "rank": 2,
+      "name": "Schönwalder SV 53 (G JE)",
+      "isSSV": true,
+      "played": 7,
+      "goals": [
+       90,
+       56
+      ],
+      "points": "12:2",
+      "difference": 34,
+      "won": 6,
+      "drawn": 0,
+      "lost": 1
+     },
+     {
+      "rank": 3,
+      "name": "SV Blau-Weiß Perleberg (G JE)",
+      "isSSV": false,
+      "played": 7,
+      "goals": [
+       88,
+       60
+      ],
+      "points": "8:6",
+      "difference": 28,
+      "won": 4,
+      "drawn": 0,
+      "lost": 3
+     },
+     {
+      "rank": 4,
+      "name": "SG Paaren (G JE)",
+      "isSSV": false,
+      "played": 10,
+      "goals": [
+       93,
+       99
+      ],
+      "points": "8:12",
+      "difference": -6,
+      "won": 4,
+      "drawn": 0,
+      "lost": 6
+     },
+     {
+      "rank": 5,
+      "name": "FK Hansa Wittstock 1919 (G JE)",
+      "isSSV": false,
+      "played": 11,
+      "goals": [
+       78,
+       118
+      ],
+      "points": "6:16",
+      "difference": -40,
+      "won": 3,
+      "drawn": 0,
+      "lost": 8
+     },
+     {
+      "rank": 6,
+      "name": "Handball Club Pritzwalk (G JE)",
+      "isSSV": false,
+      "played": 8,
+      "goals": [
+       30,
+       134
+      ],
+      "points": "0:16",
+      "difference": -104,
+      "won": 0,
+      "drawn": 0,
+      "lost": 8
+     }
+    ],
+    "message": "Offizielle Tabellenreihenfolge."
+   },
+   "matches": [
+    {
+     "id": "hb-507452-1251017",
+     "number": "1251017",
+     "home": "SV Blau-Weiß Perleberg (G JE)",
+     "away": "Schönwalder SV 53 (G JE)",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      10,
+      12
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Stadthalle Wittstock",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7798"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2026-09-20",
+     "time": "11:00",
+     "startsAt": "2026-09-20T11:00:00+02:00"
+    },
+    {
+     "id": "hb-507452-1251018",
+     "number": "1251018",
+     "home": "FK Hansa Wittstock 1919 (G JE)",
+     "away": "Schönwalder SV 53 (G JE)",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      4,
+      14
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Stadthalle Wittstock",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7798"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2026-09-20",
+     "time": "12:00",
+     "startsAt": "2026-09-20T12:00:00+02:00"
+    },
+    {
+     "id": "hb-507452-1251010",
+     "number": "1251010",
+     "home": "Schönwalder SV 53 (G JE)",
+     "away": "FK Hansa Wittstock 1919 (G JE)",
+     "kind": "match",
+     "isHome": true,
+     "score": [
+      13,
+      10
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2026-09-26",
+     "time": "10:00",
+     "startsAt": "2026-09-26T10:00:00+02:00"
+    },
+    {
+     "id": "hb-507452-1251012",
+     "number": "1251012",
+     "home": "Schönwalder SV 53 (G JE)",
+     "away": "SG Paaren (G JE)",
+     "kind": "match",
+     "isHome": true,
+     "score": [
+      10,
+      6
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2026-09-26",
+     "time": "12:30",
+     "startsAt": "2026-09-26T12:30:00+02:00"
+    },
+    {
+     "id": "hb-507452-1251022",
+     "number": "1251022",
+     "home": "Schönwalder SV 53 (G JE)",
+     "away": "SG Paaren (G JE)",
+     "kind": "match",
+     "isHome": true,
+     "score": [
+      12,
+      9
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2026-11-14",
+     "time": "10:00",
+     "startsAt": "2026-11-14T10:00:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251024",
+     "number": "1251024",
+     "home": "Schönwalder SV 53 (G JE)",
+     "away": "Handball Club Pritzwalk (G JE)",
+     "kind": "match",
+     "isHome": true,
+     "score": [
+      20,
+      4
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2026-11-14",
+     "time": "12:30",
+     "startsAt": "2026-11-14T12:30:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251028",
+     "number": "1251028",
+     "home": "SV Blau-Weiß Perleberg (G JE)",
+     "away": "Schönwalder SV 53 (G JE)",
+     "kind": "match",
+     "isHome": false,
+     "score": [
+      13,
+      9
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Rolandhalle Perleberg",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7935"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2026-12-13",
+     "time": "10:00",
+     "startsAt": "2026-12-13T10:00:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251029",
+     "number": "1251029",
+     "home": "Schönwalder SV 53 (G JE)",
+     "away": "SG Paaren (G JE)",
+     "kind": "match",
+     "isHome": true,
+     "score": [
+      0,
+      0
+     ],
+     "sets": [],
+     "state": "result",
+     "note": "",
+     "venue": {
+      "label": "Rolandhalle Perleberg",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7935"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2026-12-13",
+     "time": "11:00",
+     "startsAt": "2026-12-13T11:00:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251052",
+     "number": "1251052",
+     "home": "Handball Club Pritzwalk (G JE)",
+     "away": "Schönwalder SV 53 (G JE)",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Herbert-Quandt-Sporthalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7936"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-01-23",
+     "time": "12:00",
+     "startsAt": "2027-01-23T12:00:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251053",
+     "number": "1251053",
+     "home": "Schönwalder SV 53 (G JE)",
+     "away": "FK Hansa Wittstock 1919 (G JE)",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Herbert-Quandt-Sporthalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7936"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-01-23",
+     "time": "13:15",
+     "startsAt": "2027-01-23T13:15:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251034",
+     "number": "1251034",
+     "home": "SG Paaren (G JE)",
+     "away": "Schönwalder SV 53 (G JE)",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-02-14",
+     "time": "10:00",
+     "startsAt": "2027-02-14T10:00:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251035",
+     "number": "1251035",
+     "home": "Schönwalder SV 53 (G JE)",
+     "away": "HC Neuruppin (G JE)",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-02-14",
+     "time": "11:15",
+     "startsAt": "2027-02-14T11:15:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251039",
+     "number": "1251039",
+     "home": "HC Neuruppin (G JE)",
+     "away": "Schönwalder SV 53 (G JE)",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle am Oberstufenzentrum",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7652"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-02-27",
+     "time": "10:00",
+     "startsAt": "2027-02-27T10:00:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251038",
+     "number": "1251038",
+     "home": "SV Blau-Weiß Perleberg (G JE)",
+     "away": "Schönwalder SV 53 (G JE)",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle am Oberstufenzentrum",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7652"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-02-27",
+     "time": "11:15",
+     "startsAt": "2027-02-27T11:15:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251044",
+     "number": "1251044",
+     "home": "HC Neuruppin (G JE)",
+     "away": "Schönwalder SV 53 (G JE)",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Stadthalle Wittstock",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7798"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-03-07",
+     "time": "11:00",
+     "startsAt": "2027-03-07T11:00:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251045",
+     "number": "1251045",
+     "home": "FK Hansa Wittstock 1919 (G JE)",
+     "away": "Schönwalder SV 53 (G JE)",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Stadthalle Wittstock",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7798"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-03-07",
+     "time": "12:00",
+     "startsAt": "2027-03-07T12:00:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251005",
+     "number": "1251005",
+     "home": "Schönwalder SV 53 (G JE)",
+     "away": "SV Blau-Weiß Perleberg (G JE)",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Herbert-Quandt-Sporthalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7936"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-03-20",
+     "time": "13:15",
+     "startsAt": "2027-03-20T13:15:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251006",
+     "number": "1251006",
+     "home": "Handball Club Pritzwalk (G JE)",
+     "away": "Schönwalder SV 53 (G JE)",
+     "kind": "match",
+     "isHome": false,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Herbert-Quandt-Sporthalle",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=7936"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-03-20",
+     "time": "14:30",
+     "startsAt": "2027-03-20T14:30:00+01:00"
+    },
+    {
+     "id": "hb-507452-1251055",
+     "number": "1251055",
+     "home": "Schönwalder SV 53 (G JE)",
+     "away": "HC Neuruppin (G JE)",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-04-24",
+     "time": "10:00",
+     "startsAt": "2027-04-24T10:00:00+02:00"
+    },
+    {
+     "id": "hb-507452-1251057",
+     "number": "1251057",
+     "home": "Schönwalder SV 53 (G JE)",
+     "away": "Handball Club Pritzwalk (G JE)",
+     "kind": "match",
+     "isHome": true,
+     "score": null,
+     "sets": [],
+     "state": "scheduled",
+     "note": "",
+     "venue": {
+      "label": "Sporthalle GS Schönwalde-Siedlung",
+      "url": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/courtInfo?federation=HVBr&roundTyp=0&championship=HVBrandenburg+2026+%2F+2027&location=9186"
+     },
+     "sourceUrl": "https://hvbrandenburg-handball.liga.nu/cgi-bin/WebObjects/nuLigaHBDE.woa/wa/groupPage?displayTyp=vorrunde&displayDetail=meetings&championship=HVBrandenburg+2026+%2F+2027&group=507452",
+     "date": "2027-04-24",
+     "time": "12:30",
+     "startsAt": "2027-04-24T12:30:00+02:00"
+    }
+   ],
+   "fetchedAt": "2026-12-17T08:23:47+00:00",
+   "stale": false,
+   "teamStatus": "active",
+   "teamNote": ""
+  }
+ ]
+}

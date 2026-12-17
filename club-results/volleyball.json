@@ -1,0 +1,279 @@
+{
+ "schemaVersion": 1,
+ "sport": "volleyball",
+ "lastAttemptAt": "2026-12-17T08:24:18+00:00",
+ "lastSuccessAt": "2026-12-17T08:24:18+00:00",
+ "stale": false,
+ "source": {
+  "label": "SportsEvents24",
+  "url": "https://sportsevents24.com/federation/3640/volleyball-germany-brandenburgischer-volleyball-verband"
+ },
+ "teams": [
+  {
+   "id": "vb-mixed-2",
+   "label": "Mixed",
+   "league": "2. Kreisklasse Mixed · KSV Oranienburg",
+   "season": "2026/27",
+   "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
+   "fetchedAt": "2026-12-17T08:24:18+00:00",
+   "stale": false,
+   "teamStatus": "active",
+   "matches": [
+    {
+     "id": "mixed-1e206d5ed60d03",
+     "home": "Schönwalde",
+     "away": "Vehlefanz 2",
+     "isHome": true,
+     "score": [
+      3,
+      1
+     ],
+     "state": "result",
+     "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
+     "sets": [],
+     "note": "",
+     "venue": {
+      "label": "2830 / GS Menschenskinder"
+     },
+     "date": "2026-09-22",
+     "time": "19:45",
+     "startsAt": "2026-09-22T19:45:00+02:00"
+    },
+    {
+     "id": "mixed-fc9052ee0689e4",
+     "home": "Bergfelde",
+     "away": "Schönwalde",
+     "isHome": false,
+     "score": [
+      3,
+      2
+     ],
+     "state": "result",
+     "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
+     "sets": [],
+     "note": "",
+     "venue": {
+      "label": "3004 / Sporthalle Marie-Curie-Gymnasium"
+     },
+     "date": "2026-10-07",
+     "time": "19:30",
+     "startsAt": "2026-10-07T19:30:00+02:00"
+    },
+    {
+     "id": "mixed-5d0edc664476a6",
+     "home": "Schönwalde",
+     "away": "Zühlsdorf 2",
+     "isHome": true,
+     "score": [
+      1,
+      3
+     ],
+     "state": "result",
+     "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
+     "sets": [],
+     "note": "",
+     "venue": {
+      "label": "2830 / GS Menschenskinder"
+     },
+     "date": "2026-11-20",
+     "time": "19:00",
+     "startsAt": "2026-11-20T19:00:00+01:00"
+    },
+    {
+     "id": "mixed-66b89d1cf4f83b",
+     "home": "Schildow 2",
+     "away": "Schönwalde",
+     "isHome": false,
+     "score": null,
+     "state": "scheduled",
+     "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
+     "sets": [],
+     "note": "",
+     "venue": null,
+     "date": "2026-12-04",
+     "time": "20:30",
+     "startsAt": "2026-12-04T20:30:00+01:00"
+    },
+    {
+     "id": "mixed-60d798bb674e2e",
+     "home": "Sachsenhausen",
+     "away": "Schönwalde",
+     "isHome": false,
+     "score": null,
+     "state": "scheduled",
+     "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
+     "sets": [],
+     "note": "",
+     "venue": {
+      "label": "3901 / GS Sachsenhausen"
+     },
+     "date": "2026-12-17",
+     "time": "20:00",
+     "startsAt": "2026-12-17T20:00:00+01:00"
+    },
+    {
+     "id": "mixed-ad757a6f2f92a0",
+     "home": "Vehlefanz 2",
+     "away": "Schönwalde",
+     "isHome": false,
+     "score": null,
+     "state": "scheduled",
+     "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
+     "sets": [],
+     "note": "",
+     "venue": {
+      "label": "3930 / Nashorn-Grundschule Vehlefanz"
+     },
+     "date": "2027-01-22",
+     "time": "20:00",
+     "startsAt": "2027-01-22T20:00:00+01:00"
+    },
+    {
+     "id": "mixed-fcb28bd35595eb",
+     "home": "Schönwalde",
+     "away": "Bergfelde",
+     "isHome": true,
+     "score": null,
+     "state": "scheduled",
+     "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
+     "sets": [],
+     "note": "",
+     "venue": {
+      "label": "2830 / GS Menschenskinder"
+     },
+     "date": "2027-02-19",
+     "time": "19:00",
+     "startsAt": "2027-02-19T19:00:00+01:00"
+    },
+    {
+     "id": "mixed-fbbd75eca87d2a",
+     "home": "Zühlsdorf 2",
+     "away": "Schönwalde",
+     "isHome": false,
+     "score": null,
+     "state": "scheduled",
+     "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
+     "sets": [],
+     "note": "",
+     "venue": {
+      "label": "2501 / Käthe-Kollwitz-Gesamtschule"
+     },
+     "date": "2027-03-01",
+     "time": "20:15",
+     "startsAt": "2027-03-01T20:15:00+01:00"
+    },
+    {
+     "id": "mixed-e5496dd3234c07",
+     "home": "Schönwalde",
+     "away": "Schildow 2",
+     "isHome": true,
+     "score": null,
+     "state": "scheduled",
+     "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
+     "sets": [],
+     "note": "",
+     "venue": {
+      "label": "2830 / GS Menschenskinder"
+     },
+     "date": "2027-03-19",
+     "time": "19:00",
+     "startsAt": "2027-03-19T19:00:00+01:00"
+    },
+    {
+     "id": "mixed-b7e0023adb571f",
+     "home": "Schönwalde",
+     "away": "Sachsenhausen",
+     "isHome": true,
+     "score": null,
+     "state": "scheduled",
+     "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
+     "sets": [],
+     "note": "",
+     "venue": {
+      "label": "2830 / GS Menschenskinder"
+     },
+     "date": "2027-04-13",
+     "time": "19:00",
+     "startsAt": "2027-04-13T19:00:00+02:00"
+    }
+   ],
+   "standings": {
+    "kind": "table",
+    "rows": [
+     {
+      "rank": 1,
+      "name": "Schildow 2",
+      "isSSV": false,
+      "won": 3,
+      "played": 3,
+      "sets": [
+       9,
+       5
+      ],
+      "points": null
+     },
+     {
+      "rank": 2,
+      "name": "Zühlsdorf 2",
+      "isSSV": false,
+      "won": 2,
+      "played": 3,
+      "sets": [
+       7,
+       4
+      ],
+      "points": null
+     },
+     {
+      "rank": 3,
+      "name": "Bergfelde",
+      "isSSV": false,
+      "won": 2,
+      "played": 3,
+      "sets": [
+       8,
+       7
+      ],
+      "points": null
+     },
+     {
+      "rank": 4,
+      "name": "Schönwalde",
+      "isSSV": true,
+      "won": 1,
+      "played": 3,
+      "sets": [
+       6,
+       7
+      ],
+      "points": null
+     },
+     {
+      "rank": 5,
+      "name": "Vehlefanz 2",
+      "isSSV": false,
+      "won": 1,
+      "played": 3,
+      "sets": [
+       6,
+       8
+      ],
+      "points": null
+     },
+     {
+      "rank": 6,
+      "name": "Sachsenhausen",
+      "isSSV": false,
+      "won": 0,
+      "played": 3,
+      "sets": [
+       4,
+       9
+      ],
+      "points": null
+     }
+    ]
+   }
+  }
+ ]
+}
