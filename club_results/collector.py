@@ -38,6 +38,10 @@ class FetchError(RuntimeError):
         self.retry_seconds = retry_seconds
 
 
+class TransientError(FetchError):
+    """Retry only short network failures within the existing request budget."""
+
+
 class Fetcher:
     """No arbitrary URL proxy, parallel fetching, anti-bot bypass or login.
 
@@ -51,6 +55,8 @@ class Fetcher:
         self.robots: dict[str, RobotFileParser] = {}
         self.last_request: dict[str, float] = {}
         self.blocked: set[str] = set()
+        self.pauses: dict[str, int] = {}
+        self.retries_left = 2
         self.request_count = 0
         self.started = time.monotonic()
         self.memo: dict[str, tuple[bytes, dict]] = {}
@@ -60,11 +66,22 @@ class Fetcher:
 
     def _request(self, url: str, max_bytes: int) -> tuple[bytes, dict]:
         url = safe_source_url(url, url)
+        try:
+            return self._request_once(url, max_bytes)
+        except TransientError:
+            if (self.retries_left <= 0 or self.request_count >= 40
+                    or time.monotonic() - self.started + 4 + 17 >= 110):
+                raise
+            self.retries_left -= 1
+            time.sleep(4)
+            return self._request_once(url, max_bytes)
+
+    def _request_once(self, url: str, max_bytes: int) -> tuple[bytes, dict]:
         original_host = urlsplit(url).hostname
         for redirect in range(3):
             host = urlsplit(url).hostname
             if host in self.blocked:
-                raise FetchError("Quelle für diesen Abruf gesperrt.", 86400)
+                raise FetchError("Quelle für diesen Abruf gesperrt.", self.pauses.get(host, 86400))
             if self.request_count >= 40 or time.monotonic() - self.started > 110:
                 raise FetchError("Abrufbudget erreicht.")
             delay = 2.0
@@ -81,18 +98,19 @@ class Fetcher:
             try:
                 with self.session.get(url, timeout=(5, 12), allow_redirects=False, stream=True) as response:
                     status = response.status_code
-                    if status in {403, 406, 429}:
+                    if status in {403, 406, 429} or (status >= 400 and response.headers.get("Retry-After")):
                         print("HTTP", status, host, "robots" if urlsplit(url).path == "/robots.txt" else "data")
                         self.blocked.add(host)
-                        pause = 86400 if status != 429 else 3600
+                        pause = 86400 if status in {403, 406} else 3600
                         retry = response.headers.get("Retry-After", "")
                         if retry.isdigit():
                             pause = max(pause, int(retry))
                         elif retry:
                             try:
                                 pause = max(pause, int((parsedate_to_datetime(retry) - datetime.now(timezone.utc)).total_seconds()))
-                            except (ValueError, TypeError):
+                            except (ValueError, TypeError, OverflowError):
                                 pass
+                        self.pauses[host] = pause
                         raise FetchError(f"Quelle lehnt Abruf ab ({status}).", max(3600, pause))
                     if status in {301, 302, 303, 307, 308}:
                         target = safe_source_url(response.headers.get("Location", ""), url)
@@ -102,6 +120,8 @@ class Fetcher:
                         continue
                     if status == 404 and urlsplit(url).path == "/robots.txt":
                         return b"", {"status": 404, "content-type": "text/plain"}
+                    if status in {408, 500, 502, 503, 504}:
+                        raise TransientError(f"Temporärer HTTP-Fehler ({status}).")
                     if status != 200:
                         raise FetchError(f"Quelle vorübergehend nicht verfügbar ({status}).")
                     length = response.headers.get("Content-Length", "")
@@ -113,6 +133,10 @@ class Fetcher:
                         if len(data) > max_bytes or time.monotonic() - self.started > 110:
                             raise FetchError("Quellenantwort überschreitet Abrufbudget.")
                     return bytes(data), {k.lower(): v for k, v in response.headers.items()}
+            except requests.exceptions.SSLError as exc:
+                raise FetchError("Verbindung nicht sicher.") from exc
+            except (requests.Timeout, requests.ConnectionError, requests.exceptions.ChunkedEncodingError) as exc:
+                raise TransientError("Übertragung unterbrochen.") from exc
             except requests.RequestException as exc:
                 raise FetchError("Quellenabruf fehlgeschlagen.") from exc
         raise FetchError("Zu viele Weiterleitungen.")
@@ -246,15 +270,15 @@ def collect(sport: str, fetcher: Fetcher, previous: dict | None = None,
         envelope["stale"] = any(t.get("stale") for t in envelope["teams"])
         if not envelope["stale"]:
             envelope["lastSuccessAt"] = stamp
-        elif max((t.get("retrySeconds", 0) for t in envelope["teams"]), default=0) > 3600:
+        elif max((t.get("retrySeconds", 0) for t in envelope["teams"]), default=0) >= 3600:
             seconds = max(t.get("retrySeconds", 0) for t in envelope["teams"])
-            envelope["nextAttemptAt"] = timestamp(dt + timedelta(seconds=seconds))
+            envelope["nextAttemptAt"] = timestamp((now or datetime.now(timezone.utc)) + timedelta(seconds=seconds))
     except (FetchError, ParseError) as exc:
         if previous:
             envelope = copy.deepcopy(previous)
         envelope.update({"stale": True, "lastAttemptAt": stamp,
                          "warning": "Quelle konnte nicht aktualisiert werden. Angezeigt wird gegebenenfalls der letzte erfolgreiche Stand.",
-                         "nextAttemptAt": timestamp(dt + timedelta(seconds=getattr(exc, "retry_seconds", 3600)))})
+                         "nextAttemptAt": timestamp((now or datetime.now(timezone.utc)) + timedelta(seconds=getattr(exc, "retry_seconds", 3600)))})
         for team in envelope.get("teams", []):
             team["stale"] = True
     if sport == "handball":
