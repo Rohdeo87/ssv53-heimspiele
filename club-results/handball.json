@@ -1,7 +1,7 @@
 {
  "schemaVersion": 1,
  "sport": "handball",
- "lastAttemptAt": "2026-12-25T01:45:03+00:00",
+ "lastAttemptAt": "2026-12-26T02:37:40+00:00",
  "lastSuccessAt": "2026-12-17T08:23:47+00:00",
  "stale": true,
  "source": {
@@ -2096,5 +2096,5 @@
   }
  ],
  "warning": "Quelle konnte nicht aktualisiert werden. Angezeigt wird gegebenenfalls der letzte erfolgreiche Stand.",
- "nextAttemptAt": "2026-12-26T01:45:03+00:00"
+ "nextAttemptAt": "2026-12-27T02:37:41+00:00"
 }
