@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T09:57:23+00:00",
+  "generatedAt": "2026-12-28T20:54:07+00:00",
   "status": "ok",
   "matches": [
     {
@@ -786,6 +786,34 @@
       "locationSource": "fussball.de",
       "source": "fussball.de",
       "checksum": "c2b548cb45fa425dd6e9a24b033a10a1cfb8c17cf3c18d7fdcaf3edc71a43060"
+    },
+    {
+      "id": "dfb:0331B2PHHC000000VS5489BUVVBS2TP8",
+      "title": "Schönwalder SV – VfL Nauen I",
+      "start": "2027-03-06T10:00+01:00",
+      "end": "2027-03-06T11:25+01:00",
+      "occupancyStart": "2027-03-06T09:00+01:00",
+      "occupancyEnd": "2027-03-06T12:25+01:00",
+      "kickoff": "2027-03-06T10:00+01:00",
+      "matchDurationMinutes": 85,
+      "durationRule": "flb-jugendordnung-2025-12-13-d-2x30+halftime-15+cup-max-10",
+      "competitionFormat": "cup",
+      "matchType": "PO",
+      "place": "kunstrasen",
+      "calendar": "Kunstrasen",
+      "team": "Schönwalder SV",
+      "teamCategory": "D-Junioren | Kreispokal",
+      "teamRole": "home",
+      "homeTeam": "Schönwalder SV",
+      "awayTeam": "VfL Nauen I",
+      "competition": "Sa, | D-Junioren | Kreispokal",
+      "description": "D-Junioren · Kreispokal",
+      "status": "",
+      "detailLink": "https://www.fussball.de/spiel/schoenwalder-sv-vfl-nauen-i/-/spiel/0331B2PHHC000000VS5489BUVVBS2TP8",
+      "location": "Kunstrasenplatz, Sportplatz Schönwalde Strandbad, Platz 2, KR, Kurmärkische Str. 2, 14621 Schönwalde-Glien",
+      "locationSource": "fussball.de",
+      "source": "fussball.de",
+      "checksum": "dbea06a1ba2fca9ed03b30e270c8f30705bf9aae158e1e1c33c7d6b4db81c96e"
     },
     {
       "id": "dfb:031HB5BDEG000000VS5489BTVVG7L386",

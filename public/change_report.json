@@ -1,14 +1,14 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T09:57:23.598810+00:00",
+  "generatedAt": "2026-12-28T20:54:08.229040+00:00",
   "status": "ok",
   "counts": {
     "before": 42,
-    "after": 42,
-    "added": 0,
+    "after": 43,
+    "added": 1,
     "changed": 0,
     "removed": 0,
-    "effectiveAfter": 42,
+    "effectiveAfter": 43,
     "retained": 0,
     "released": 0
   },
@@ -21,7 +21,36 @@
       "confirmed": true
     }
   },
-  "added": [],
+  "added": [
+    {
+      "id": "dfb:0331B2PHHC000000VS5489BUVVBS2TP8",
+      "title": "Schönwalder SV – VfL Nauen I",
+      "start": "2027-03-06T10:00+01:00",
+      "end": "2027-03-06T11:25+01:00",
+      "occupancyStart": "2027-03-06T09:00+01:00",
+      "occupancyEnd": "2027-03-06T12:25+01:00",
+      "kickoff": "2027-03-06T10:00+01:00",
+      "matchDurationMinutes": 85,
+      "durationRule": "flb-jugendordnung-2025-12-13-d-2x30+halftime-15+cup-max-10",
+      "competitionFormat": "cup",
+      "matchType": "PO",
+      "place": "kunstrasen",
+      "calendar": "Kunstrasen",
+      "team": "Schönwalder SV",
+      "teamCategory": "D-Junioren | Kreispokal",
+      "teamRole": "home",
+      "homeTeam": "Schönwalder SV",
+      "awayTeam": "VfL Nauen I",
+      "competition": "Sa, | D-Junioren | Kreispokal",
+      "description": "D-Junioren · Kreispokal",
+      "status": "",
+      "detailLink": "https://www.fussball.de/spiel/schoenwalder-sv-vfl-nauen-i/-/spiel/0331B2PHHC000000VS5489BUVVBS2TP8",
+      "location": "Kunstrasenplatz, Sportplatz Schönwalde Strandbad, Platz 2, KR, Kurmärkische Str. 2, 14621 Schönwalde-Glien",
+      "locationSource": "fussball.de",
+      "source": "fussball.de",
+      "checksum": "dbea06a1ba2fca9ed03b30e270c8f30705bf9aae158e1e1c33c7d6b4db81c96e"
+    }
+  ],
   "changed": [],
   "removed": [],
   "retained": [],
@@ -29,12 +58,12 @@
   "publication": {
     "schemaVersion": 1,
     "status": "ok",
-    "sourceGeneratedAt": "2026-12-28T09:57:23+00:00",
-    "sourceDigest": "8ee9f779dfa314f81c6c2c54de9833abf9df47b87f3aa7fe3a5d1cef8f0fcd14",
-    "sourceCount": 42,
+    "sourceGeneratedAt": "2026-12-28T20:54:07+00:00",
+    "sourceDigest": "23ac70148afaa2617fd7e364fedc491444aaf73cf407aea36a6126051a9ba849",
+    "sourceCount": 43,
     "retainedCount": 0,
-    "effectiveCount": 42,
+    "effectiveCount": 43,
     "requiredConsumer": null,
-    "effectiveDigest": "74419c048b5e53a1db82cad97d7ebfe01fe2e8d29ab1c9dc9fd4b77043823f9f"
+    "effectiveDigest": "1817c1330976b327a2ab37f272cfde53c5a9c2ad670d654c0e9a66b245e72eaf"
   }
 }

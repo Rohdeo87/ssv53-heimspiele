@@ -4,7 +4,7 @@
   "invalid_included": [],
   "by_calendar": {
     "Rasen": 37,
-    "Kunstrasen": 5
+    "Kunstrasen": 6
   },
   "event_timing": {
     "before_minutes": 60,
@@ -41,7 +41,7 @@
     {
       "date_from": "2027-01-01",
       "date_to": "2027-03-31",
-      "competition_rows": 13
+      "competition_rows": 14
     },
     {
       "date_from": "2027-04-01",
@@ -106,11 +106,11 @@
       "depth": 0,
       "source_url": "https://www.fussball.de/ajax.club.matchplan/-/id/00ES8GNBL0000049VV0AG08LVUPGND5I/mode/PAGE/show-filter/false/show-venues/true/mime-type/HTML/datum-von/2027-01-01/datum-bis/2027-03-31/max/50",
       "source_scope": "all club teams; inclusion decided only by venue",
-      "competition_rows": 13,
-      "source_detail_ids": 10,
-      "parsed_matches_before_duplicate_merge": 13,
-      "parsed_matches": 13,
-      "parsed_detail_ids": 10,
+      "competition_rows": 14,
+      "source_detail_ids": 11,
+      "parsed_matches_before_duplicate_merge": 14,
+      "parsed_matches": 14,
+      "parsed_detail_ids": 11,
       "missing_detail_ids": [],
       "source_festival_groups": 0,
       "missing_festival_groups": [],

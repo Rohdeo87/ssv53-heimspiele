@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:57:23+00:00",
+  "generated_at": "2026-12-28T20:54:07+00:00",
   "selection_mode": "club-wide venue",
   "event_timing": {
     "before_minutes": 60,
@@ -21,18 +21,18 @@
       "ssv53-festival-unclear-duration-90-20260831"
     ]
   },
-  "total": 119,
-  "included": 42,
+  "total": 120,
+  "included": 43,
   "review": 0,
   "excluded": 77,
   "by_calendar": {
     "Rasen": 37,
-    "Kunstrasen": 5
+    "Kunstrasen": 6
   },
   "by_team": {
     "Schönwalder SV": {
-      "total": 37,
-      "included": 17,
+      "total": 38,
+      "included": 18,
       "excluded": 20,
       "review": 0
     },
@@ -128,7 +128,7 @@
     {
       "date_from": "2027-01-01",
       "date_to": "2027-03-31",
-      "competition_rows": 13
+      "competition_rows": 14
     },
     {
       "date_from": "2027-04-01",
