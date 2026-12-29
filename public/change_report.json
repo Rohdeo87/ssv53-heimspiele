@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T20:54:08.229040+00:00",
+  "generatedAt": "2026-12-29T03:46:33.150473+00:00",
   "status": "ok",
   "counts": {
-    "before": 42,
+    "before": 43,
     "after": 43,
-    "added": 1,
+    "added": 0,
     "changed": 0,
     "removed": 0,
     "effectiveAfter": 43,
@@ -21,36 +21,7 @@
       "confirmed": true
     }
   },
-  "added": [
-    {
-      "id": "dfb:0331B2PHHC000000VS5489BUVVBS2TP8",
-      "title": "Schönwalder SV – VfL Nauen I",
-      "start": "2027-03-06T10:00+01:00",
-      "end": "2027-03-06T11:25+01:00",
-      "occupancyStart": "2027-03-06T09:00+01:00",
-      "occupancyEnd": "2027-03-06T12:25+01:00",
-      "kickoff": "2027-03-06T10:00+01:00",
-      "matchDurationMinutes": 85,
-      "durationRule": "flb-jugendordnung-2025-12-13-d-2x30+halftime-15+cup-max-10",
-      "competitionFormat": "cup",
-      "matchType": "PO",
-      "place": "kunstrasen",
-      "calendar": "Kunstrasen",
-      "team": "Schönwalder SV",
-      "teamCategory": "D-Junioren | Kreispokal",
-      "teamRole": "home",
-      "homeTeam": "Schönwalder SV",
-      "awayTeam": "VfL Nauen I",
-      "competition": "Sa, | D-Junioren | Kreispokal",
-      "description": "D-Junioren · Kreispokal",
-      "status": "",
-      "detailLink": "https://www.fussball.de/spiel/schoenwalder-sv-vfl-nauen-i/-/spiel/0331B2PHHC000000VS5489BUVVBS2TP8",
-      "location": "Kunstrasenplatz, Sportplatz Schönwalde Strandbad, Platz 2, KR, Kurmärkische Str. 2, 14621 Schönwalde-Glien",
-      "locationSource": "fussball.de",
-      "source": "fussball.de",
-      "checksum": "dbea06a1ba2fca9ed03b30e270c8f30705bf9aae158e1e1c33c7d6b4db81c96e"
-    }
-  ],
+  "added": [],
   "changed": [],
   "removed": [],
   "retained": [],
@@ -58,8 +29,8 @@
   "publication": {
     "schemaVersion": 1,
     "status": "ok",
-    "sourceGeneratedAt": "2026-12-28T20:54:07+00:00",
-    "sourceDigest": "23ac70148afaa2617fd7e364fedc491444aaf73cf407aea36a6126051a9ba849",
+    "sourceGeneratedAt": "2026-12-29T03:46:32+00:00",
+    "sourceDigest": "b03476c47e32c43b8d2daf952a5eb3dfa63d8589bac121cdfe6cbaa2bdf96f3b",
     "sourceCount": 43,
     "retainedCount": 0,
     "effectiveCount": 43,
