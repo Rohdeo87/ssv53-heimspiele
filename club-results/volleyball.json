@@ -1,8 +1,8 @@
 {
  "schemaVersion": 1,
  "sport": "volleyball",
- "lastAttemptAt": "2027-01-01T10:11:08+00:00",
- "lastSuccessAt": "2027-01-01T10:11:08+00:00",
+ "lastAttemptAt": "2027-01-01T18:29:11+00:00",
+ "lastSuccessAt": "2027-01-01T18:29:11+00:00",
  "stale": false,
  "source": {
   "label": "SportsEvents24",
@@ -15,7 +15,7 @@
    "league": "2. Kreisklasse Mixed · KSV Oranienburg",
    "season": "2026/27",
    "sourceUrl": "https://sportsevents24.com/tournament/172406/volleyball-germany-bbvv-2-kreisklasse-mixed-ksv-oranienburg-2026-2027",
-   "fetchedAt": "2027-01-01T10:11:08+00:00",
+   "fetchedAt": "2027-01-01T18:29:11+00:00",
    "stale": false,
    "teamStatus": "active",
    "matches": [
